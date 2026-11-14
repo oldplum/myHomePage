@@ -57,6 +57,7 @@
 * **字体**：[Google Fonts - Noto Serif SC](https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@200..900&display=swap)（思源宋体）
 * **API 服务**：[Hitokoto 一言](https://developer.hitokoto.cn/)
 * **灵感来源**：[imsyy/home](https://github.com/imsyy/home) & [StarnekOvO/myself-ghpage](https://github.com/StarnekOvO/myself-ghpage)
+* **背景壁纸**：原主题默认背景图由 [bggenerator.com](https://bggenerator.com/) 生成
 
 ---
 
